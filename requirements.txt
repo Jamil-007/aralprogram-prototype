@@ -1,0 +1,10 @@
+# LlamaIndex core and SQL dependencies
+llama-index==0.10.12
+llama-index-llms-openrouter==0.1.4
+sqlalchemy==2.0.25
+psycopg2-binary==2.9.9
+
+# Database and utilities
+python-dotenv==1.0.1
+
+llama_index.embeddings.huggingface
